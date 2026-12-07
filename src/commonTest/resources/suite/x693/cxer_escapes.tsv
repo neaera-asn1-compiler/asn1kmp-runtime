@@ -1,0 +1,17 @@
+scope	module	type	label	encoding	octets	jer	clause
+main	FruitXmlEscapes	Recipe-Line	ampersand	cxer	<Recipe-Line>salt &amp; pepper</Recipe-Line>	"salt & pepper"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Line	angle-brackets	cxer	<Recipe-Line>&lt;chop&gt; then &lt;stir&gt;</Recipe-Line>	"<chop> then <stir>"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Line	bell	cxer	<Recipe-Line>ring<bel/></Recipe-Line>	"ring\u0007"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Line	every-control	cxer	<Recipe-Line><nul/><soh/><stx/><etx/><eot/><enq/><ack/><bel/><bs/><vt/><ff/><so/><si/><dle/><dc1/><dc2/><dc3/><dc4/><nak/><syn/><etb/><can/><em/><sub/><esc/><is4/><is3/><is2/><is1/></Recipe-Line>	"\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\u000b\f\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Line	tab-and-line-feed	cxer	<Recipe-Line>peel\tcore\nslice</Recipe-Line>	"peel\tcore\nslice"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Line	delete	cxer	<Recipe-Line>mash</Recipe-Line>	"mash"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Label-Text	two-hyphens	cxer	<Label-Text>plum--pear</Label-Text>	"plum--pear"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Label-Text	comment-marks	cxer	<Label-Text>fig/*date*/</Label-Text>	"fig/*date*/"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Label-Text	past-ffff	cxer	<Label-Text>red 🍎</Label-Text>	"red 🍎"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Card	escapes-inside	cxer	<Recipe-Card><title>Plum &amp; Pear</title><step>&lt;bake&gt;<esc/></step></Recipe-Card>	{"title": "Plum & Pear", "step": "<bake>\u001b"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Line	sample-minimal	cxer	<Recipe-Line/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Line	sample-full	cxer	<Recipe-Line>01234567</Recipe-Line>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Label-Text	sample-minimal	cxer	<Label-Text/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Label-Text	sample-full	cxer	<Label-Text>abcdefgh</Label-Text>	"abcdefgh"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Card	sample-minimal	cxer	<Recipe-Card><title/><step/></Recipe-Card>	{"title":"","step":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+main	FruitXmlEscapes	Recipe-Card	sample-full	cxer	<Recipe-Card><title>abcdefgh</title><step>01234567</step></Recipe-Card>	{"title":"abcdefgh","step":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

@@ -1,0 +1,31 @@
+# Gradle and Kotlin caches and build output, here and in example/
+.gradle/
+.kotlin/
+build/
+out/
+local.properties
+
+# The yarn lock files of the JS and Wasm test tools, which Gradle rewrites when the Kotlin version changes
+kotlin-js-store/
+
+# Keep the wrapper, which a global *.jar rule would otherwise hide
+!gradle/wrapper/gradle-wrapper.jar
+
+# JVM crash logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Editors and IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.fleet/
+*.swp
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
